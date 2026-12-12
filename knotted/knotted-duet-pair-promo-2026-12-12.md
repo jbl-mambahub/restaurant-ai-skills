@@ -1,6 +1,6 @@
 # 🍩 Knotted Duet · Pair — 상시 세트 메뉴 & 경험형 프로모션 기획
 
-> ⚠️ **2026-12-12 갱신 — 이름은 `Knotted Pair` 하나로 통일됐습니다.** `Duet`는 폐기(메뉴판의 `Matcha Duo`와 혼동). 2인은 `Double Pair`(서로 다른 Pair 2개, 한 트레이) 하나로 단순화. 현장 실행은 **[`knotted-pair-ops-playbook-2026-12-12.md`](knotted-pair-ops-playbook-2026-12-12.md)** 를 보세요 — 이 문서는 산수·근거·대안을 담은 상세 기획(참고용)입니다.
+> ⚠️ **2026-12-12 최종 확정 — 이름은 `Knotted Duet` + `Duet × 2` (둘이서 1 Duet씩).** 이 문서는 그 결론까지의 상세 기획·근거·대안 기록이며, 본문 일부(이름 통일, `아이스 고정`)는 최종안과 다를 수 있습니다. **현장 기준은 [`knotted-duet-ops-playbook-2026-12-12.md`](knotted-duet-ops-playbook-2026-12-12.md) 하나** — 여기서 HOT은 1순위 같은 가격(크림탑 HOT 12oz), 폴백 일반 HOT −1,000원으로 대체 가능합니다.
 
 > **Duet — "Enjoy Knotted in Duet"**
 > 매일의 한 사람에게, 한 잔과 한 조각
