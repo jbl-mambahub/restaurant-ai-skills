@@ -1,5 +1,7 @@
 # 🍩 Knotted Duet · Pair — 상시 세트 메뉴 & 경험형 프로모션 기획
 
+> ⚠️ **2026-12-12 갱신 — 이름은 `Knotted Pair` 하나로 통일됐습니다.** `Duet`는 폐기(메뉴판의 `Matcha Duo`와 혼동). 2인은 `Double Pair`(서로 다른 Pair 2개, 한 트레이) 하나로 단순화. 현장 실행은 **[`knotted-pair-ops-playbook-2026-12-12.md`](knotted-pair-ops-playbook-2026-12-12.md)** 를 보세요 — 이 문서는 산수·근거·대안을 담은 상세 기획(참고용)입니다.
+
 > **Duet — "Enjoy Knotted in Duet"**
 > 매일의 한 사람에게, 한 잔과 한 조각
 >
